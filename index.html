@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STM32 Blue Pill - Push Button Controlled LED</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #101827;
+            color: white;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #172b4d;
+            text-align: center;
+            padding: 65px 20px;
+        }
+
+        header h1 {
+            color: #55c8ff;
+            font-size: 34px;
+        }
+
+        header p {
+            color: #d1d5db;
+        }
+
+        main {
+            max-width: 850px;
+            margin: 35px auto;
+            padding: 20px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 25px;
+            margin-bottom: 22px;
+            border-radius: 12px;
+        }
+
+        h2 {
+            color: #55c8ff;
+        }
+
+        .button {
+            display: inline-block;
+            background: #087fce;
+            color: white;
+            text-decoration: none;
+            padding: 12px 22px;
+            margin: 8px;
+            border-radius: 7px;
+        }
+
+        .button:hover {
+            background: #075fa0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #aab6c5;
+        }
+
+        code {
+            color: #55c8ff;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>STM32 Blue Pill</h1>
+        <h2>Push Button Controlled LED</h2>
+        <p>Embedded Systems Minor Project</p>
+    </header>
+
+    <main>
+
+        <section class="card">
+            <h2>Project Overview</h2>
+            <p>
+                This project demonstrates GPIO input and output
+                using the STM32 Blue Pill microcontroller.
+                A push button controls an LED. When the button
+                is pressed, the LED turns ON. When the button
+                is released, the LED turns OFF.
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>Components Used</h2>
+            <ul>
+                <li>STM32 Blue Pill (STM32F103C8T6)</li>
+                <li>LED</li>
+                <li>220 Ohm resistor</li>
+                <li>Push button</li>
+                <li>Connecting wires</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>GPIO Configuration</h2>
+            <p>LED output pin: <code>PA0</code></p>
+            <p>Push button input pin: <code>PA1</code></p>
+            <p>Button mode: <code>INPUT_PULLUP</code></p>
+        </section>
+
+        <section class="card">
+            <h2>Working Principle</h2>
+            <p>
+                The STM32 reads the push button through GPIO input.
+                When the button is pressed, the input becomes LOW
+                and the LED is switched ON. When released, the LED
+                is switched OFF.
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>Project Simulation</h2>
+            <p>
+                The circuit was developed and tested using
+                the Wokwi online simulator.
+            </p>
+
+            <a class="button"
+               href="https://wokwi.com/projects/484759777237552129"
+               target="_blank">
+                Open Wokwi Simulation
+            </a>
+        </section>
+
+        <section class="card">
+            <h2>Source Code</h2>
+            <p>
+                View the project source code and files
+                in the GitHub repository.
+            </p>
+
+            <a class="button"
+               href="https://github.com/josephcdavis2020-cpu/stm32-push-button-led"
+               target="_blank">
+                View GitHub Repository
+            </a>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>STM32 Blue Pill - Push Button Controlled LED</p>
+        <p>Embedded Systems Minor Project</p>
+    </footer>
+
+</body>
+</html>
